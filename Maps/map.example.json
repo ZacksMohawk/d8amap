@@ -1,0 +1,15 @@
+{
+	"metadata" : {
+		"includeUnmappedFields" : false
+	},
+	"forward" : {
+		"ID" : "userid",
+		"Name" : "username",
+		"Location" : "location"
+	},
+	"reverse" : {
+		"userid" : "ID",
+		"username" : "Name",
+		"location" : "Location"
+	}
+}
